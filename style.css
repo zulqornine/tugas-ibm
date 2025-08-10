@@ -1,0 +1,16 @@
+.jumbotron {
+        background-color: #f8f9fa;
+        padding: 5rem 1rem;
+        text-align: center;
+      }
+.portfolio img {
+        width: 100%;
+        height: auto;
+      }
+footer {
+        background-color: #343a40;
+        color: white;
+        padding: 1rem 0;
+        text-align: center;
+        margin-top: 3rem;
+      }
